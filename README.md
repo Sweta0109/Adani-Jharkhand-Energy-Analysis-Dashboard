@@ -79,6 +79,3 @@ This project is part of my data analytics portfolio, showcasing my ability to an
 
 ---
 
-Contact
-
-For any queries or suggestions, feel free to connect.
